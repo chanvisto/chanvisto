@@ -29,8 +29,8 @@ I am a passionate Full-Stack Developer focused on building scalable web applicat
 Let's collaborate on open-source projects, talk about Web3, or discuss exciting startup ideas!
 
 *   **LinkedIn:** [linkedin.com/in/chanvisto](https://linkedin.com/in/chanvisto)
-*   **YouTube (Chanvisto):** [youtube.com/@ChanvistoOfficial](https://youtube.com/@chanvistoofficcial) 
+*   **YouTube (Chanvisto):** [youtube.com/@ChanvistoOfficial](https://youtube.com/@chanvistoofficial) 
 *   **Portfolio:** [chanvisto.com](https://chanvisto.com)
-*   **instagram:** [instagram.com/chanvisto](https://instagram.com/chanvisto)
+*   **instagram:** [instagram.com/chanvisto](https://www.instagram.com/chanvistoofficial)
 
 *"Empowering ideas through code and visual storytelling."*
