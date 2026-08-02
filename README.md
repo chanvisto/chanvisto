@@ -7,7 +7,7 @@
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&multiline=true&width=650&lines=Full-Stack+Developer+%F0%9F%9A%80;React+%2B+.NET+%2B+Node.js+Engineer;Web3+%26+AI-Driven+Applications;Let's+Build+Something+Amazing!" alt="Typing animation: Full-Stack Developer, React, .NET, Node.js, Web3, AI" />
 </a>
-
+<br>
 <!-- Social badges -->
 <p>
   <a href="https://linkedin.com/in/chanvisto">
